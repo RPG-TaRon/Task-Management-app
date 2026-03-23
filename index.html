@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Task Manager</title>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <input type="text" id="taskName" placeholder="Task name" />
+    <input type="text" id="taskCategory" placeholder="Category" />
+    <input type="date" id="taskDeadline" />
+
+    <select id="taskStatus">
+      <option value="Pending">Pending</option>
+      <option value="Completed">Completed</option>
+    </select>
+
+    <button id="addTaskButton">Add Task</button>
+
+    <div></div>
+
+    <select id="filterType">
+      <option value="all">Show All</option>
+      <option value="Pending">Pending</option>
+      <option value="Completed">Completed</option>
+    </select>
+
+    <input type="text" id="filterCategory" placeholder="Filter by category" />
+    <button id="filterButton">Filter Tasks</button>
+
+       <h1>Task List</h1>
+    <ul id="taskList"></ul>
+
+  </body>
+</html>

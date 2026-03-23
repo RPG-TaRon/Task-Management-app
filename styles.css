@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+input, select, button {
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+#taskList {
+  margin-top: 20px;
+}
